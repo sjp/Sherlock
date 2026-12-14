@@ -24,7 +24,7 @@
 
     <ItemGroup>
         <PackageReference Include="Microsoft.SourceLink.GitHub" Version="11.0.101" PrivateAssets="All"/>
-        <PackageReference Include="Roslynator.Analyzers" Version="5.0.1">
+        <PackageReference Include="Roslynator.Analyzers" Version="5.1.0">
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
             <PrivateAssets>all</PrivateAssets>
         </PackageReference>
